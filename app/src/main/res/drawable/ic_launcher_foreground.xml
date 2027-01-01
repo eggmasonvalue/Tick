@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle full circular track -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:strokeWidth="6"
+        android:strokeColor="@android:color/system_accent1_200" />
+    <!-- 75% progress arc starting at 12 o'clock clockwise to 9 o'clock -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 28,54"
+        android:strokeWidth="6"
+        android:strokeColor="@android:color/system_accent1_700"
+        android:strokeLineCap="round" />
+    <!-- Minimalist % slash -->
+    <path
+        android:pathData="M46.5,61.5 L61.5,46.5"
+        android:strokeWidth="4.2"
+        android:strokeColor="@android:color/system_accent1_800"
+        android:strokeLineCap="round" />
+    <!-- Top-left % dot -->
+    <path
+        android:fillColor="@android:color/system_accent1_800"
+        android:pathData="M47,44 A3,3 0 1,1 46.99,44 Z" />
+    <!-- Bottom-right % dot -->
+    <path
+        android:fillColor="@android:color/system_accent1_800"
+        android:pathData="M61,58 A3,3 0 1,1 60.99,58 Z" />
+</vector>

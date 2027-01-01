@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tick</string>
+    <string name="widget_name">Tick</string>
+    <string name="widget_description">Shows the percentage of time elapsed or remaining for an annual date or milestone.</string>
+</resources>
